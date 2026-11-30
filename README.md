@@ -20,5 +20,11 @@ Built at the Teach2Reach hackathon by team Pairadox.
 4. python app.py
 5. Open http://127.0.0.1:5000
 
+## AI modes
+- Private mode: install Ollama (ollama.com), run `ollama pull qwen3:1.7b`
+  and keep Ollama running. No internet needed.
+- Online mode: put GEMINI_API_KEY=your_key in a .env file.
+  Needs internet.
+
 ## Team
-Pairadox: [name 1] and [name 2]
+Pairadox: [nourcenne] and [noor il islem]
